@@ -1,0 +1,12 @@
+.div-container h1{
+    border: solid;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.div-container button{
+    border: solid;
+    padding: 10px;
+    font-size: 25px;
+    border-radius: 10px;
+}
